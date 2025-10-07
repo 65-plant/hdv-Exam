@@ -1,4 +1,19 @@
-# Ignore Nextflow logs and temp folders
-.nextflow*
+# Nextflow work directory
 work/
-output/
+
+# Results
+results/
+
+# Test data
+data/
+
+# Nextflow logs
+.nextflow/
+.nextflow.log*
+
+# Singularity cache
+singularity_containers/
+
+# System files
+.DS_Store
+*~
